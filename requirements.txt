@@ -1,0 +1,7 @@
+# Python 3.12. FFmpeg and ffprobe are external executables.
+-r engine/requirements.txt
+fastapi==0.115.13
+pydantic==2.11.7
+python-multipart==0.0.20
+uvicorn==0.34.3
+httpx==0.28.1

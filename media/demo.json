@@ -1,0 +1,2535 @@
+{
+  "duration": 154.485986,
+  "language": "en",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.18,
+      "text": "15",
+      "confidence": 0.082
+    },
+    {
+      "start": 0.18,
+      "end": 0.52,
+      "text": "forward,",
+      "confidence": 0.377
+    },
+    {
+      "start": 3.29,
+      "end": 3.81,
+      "text": "altitude,",
+      "confidence": 0.902
+    },
+    {
+      "start": 4.13,
+      "end": 4.45,
+      "text": "velocity,",
+      "confidence": 0.996
+    },
+    {
+      "start": 4.69,
+      "end": 4.73,
+      "text": "light,",
+      "confidence": 0.517
+    },
+    {
+      "start": 5.76,
+      "end": 6.28,
+      "text": "and",
+      "confidence": 0.797
+    },
+    {
+      "start": 6.28,
+      "end": 6.5,
+      "text": "half",
+      "confidence": 0.432
+    },
+    {
+      "start": 6.5,
+      "end": 6.8,
+      "text": "down,",
+      "confidence": 0.896
+    },
+    {
+      "start": 7.24,
+      "end": 7.32,
+      "text": "to",
+      "confidence": 0.054
+    },
+    {
+      "start": 7.32,
+      "end": 7.56,
+      "text": "20",
+      "confidence": 0.89
+    },
+    {
+      "start": 7.56,
+      "end": 7.8,
+      "text": "feet,",
+      "confidence": 0.967
+    },
+    {
+      "start": 9.66,
+      "end": 10.04,
+      "text": "15",
+      "confidence": 0.945
+    },
+    {
+      "start": 10.04,
+      "end": 10.58,
+      "text": "forward,",
+      "confidence": 0.93
+    },
+    {
+      "start": 13.24,
+      "end": 13.72,
+      "text": "forward,",
+      "confidence": 0.798
+    },
+    {
+      "start": 13.86,
+      "end": 13.94,
+      "text": "coming",
+      "confidence": 0.692
+    },
+    {
+      "start": 13.94,
+      "end": 14.2,
+      "text": "down",
+      "confidence": 0.99
+    },
+    {
+      "start": 14.2,
+      "end": 14.38,
+      "text": "nicely,",
+      "confidence": 0.441
+    },
+    {
+      "start": 14.76,
+      "end": 14.92,
+      "text": "200",
+      "confidence": 0.65
+    },
+    {
+      "start": 14.92,
+      "end": 15.18,
+      "text": "feet,",
+      "confidence": 0.986
+    },
+    {
+      "start": 15.62,
+      "end": 15.82,
+      "text": "four",
+      "confidence": 0.354
+    },
+    {
+      "start": 15.82,
+      "end": 15.94,
+      "text": "and",
+      "confidence": 0.978
+    },
+    {
+      "start": 15.94,
+      "end": 15.98,
+      "text": "a",
+      "confidence": 0.967
+    },
+    {
+      "start": 15.98,
+      "end": 16.16,
+      "text": "half",
+      "confidence": 0.999
+    },
+    {
+      "start": 16.16,
+      "end": 16.4,
+      "text": "down,",
+      "confidence": 0.995
+    },
+    {
+      "start": 16.72,
+      "end": 17.02,
+      "text": "five",
+      "confidence": 0.976
+    },
+    {
+      "start": 17.02,
+      "end": 17.16,
+      "text": "and",
+      "confidence": 0.996
+    },
+    {
+      "start": 17.16,
+      "end": 17.24,
+      "text": "a",
+      "confidence": 0.986
+    },
+    {
+      "start": 17.24,
+      "end": 17.4,
+      "text": "half",
+      "confidence": 1.0
+    },
+    {
+      "start": 17.4,
+      "end": 17.66,
+      "text": "down,",
+      "confidence": 0.993
+    },
+    {
+      "start": 21.6,
+      "end": 21.72,
+      "text": "within",
+      "confidence": 0.738
+    },
+    {
+      "start": 21.72,
+      "end": 21.98,
+      "text": "50,",
+      "confidence": 0.202
+    },
+    {
+      "start": 22.44,
+      "end": 22.66,
+      "text": "and",
+      "confidence": 0.904
+    },
+    {
+      "start": 22.66,
+      "end": 23.12,
+      "text": "half",
+      "confidence": 1.0
+    },
+    {
+      "start": 23.12,
+      "end": 23.34,
+      "text": "down,",
+      "confidence": 0.985
+    },
+    {
+      "start": 23.64,
+      "end": 23.88,
+      "text": "five",
+      "confidence": 0.979
+    },
+    {
+      "start": 23.88,
+      "end": 24.04,
+      "text": "and",
+      "confidence": 0.998
+    },
+    {
+      "start": 24.04,
+      "end": 24.1,
+      "text": "a",
+      "confidence": 0.985
+    },
+    {
+      "start": 24.1,
+      "end": 24.26,
+      "text": "half",
+      "confidence": 1.0
+    },
+    {
+      "start": 24.26,
+      "end": 24.5,
+      "text": "down,",
+      "confidence": 0.991
+    },
+    {
+      "start": 24.88,
+      "end": 25.22,
+      "text": "nine",
+      "confidence": 0.828
+    },
+    {
+      "start": 26.05,
+      "end": 26.51,
+      "text": "forward,",
+      "confidence": 0.963
+    },
+    {
+      "start": 28.87,
+      "end": 29.35,
+      "text": "that's",
+      "confidence": 0.621
+    },
+    {
+      "start": 29.35,
+      "end": 29.53,
+      "text": "good,",
+      "confidence": 0.998
+    },
+    {
+      "start": 30.64,
+      "end": 30.78,
+      "text": "and",
+      "confidence": 0.897
+    },
+    {
+      "start": 30.78,
+      "end": 30.98,
+      "text": "20",
+      "confidence": 0.987
+    },
+    {
+      "start": 30.98,
+      "end": 31.3,
+      "text": "feet,",
+      "confidence": 0.999
+    },
+    {
+      "start": 36.12,
+      "end": 36.16,
+      "text": "100",
+      "confidence": 0.62
+    },
+    {
+      "start": 36.16,
+      "end": 36.48,
+      "text": "feet,",
+      "confidence": 0.999
+    },
+    {
+      "start": 36.82,
+      "end": 36.94,
+      "text": "three",
+      "confidence": 0.947
+    },
+    {
+      "start": 36.94,
+      "end": 37.04,
+      "text": "and",
+      "confidence": 0.997
+    },
+    {
+      "start": 37.04,
+      "end": 37.12,
+      "text": "a",
+      "confidence": 0.981
+    },
+    {
+      "start": 37.12,
+      "end": 37.28,
+      "text": "half",
+      "confidence": 1.0
+    },
+    {
+      "start": 37.28,
+      "end": 37.52,
+      "text": "down,",
+      "confidence": 0.992
+    },
+    {
+      "start": 37.82,
+      "end": 37.86,
+      "text": "nine",
+      "confidence": 0.993
+    },
+    {
+      "start": 37.86,
+      "end": 38.22,
+      "text": "forward,",
+      "confidence": 0.985
+    },
+    {
+      "start": 39.36,
+      "end": 39.92,
+      "text": "five",
+      "confidence": 0.645
+    },
+    {
+      "start": 39.92,
+      "end": 40.2,
+      "text": "percent,",
+      "confidence": 0.872
+    },
+    {
+      "start": 41.95,
+      "end": 41.99,
+      "text": "75",
+      "confidence": 0.238
+    },
+    {
+      "start": 41.99,
+      "end": 43.77,
+      "text": "feet,",
+      "confidence": 0.937
+    },
+    {
+      "start": 46.27,
+      "end": 47.23,
+      "text": "feet,",
+      "confidence": 0.997
+    },
+    {
+      "start": 47.23,
+      "end": 47.59,
+      "text": "looking",
+      "confidence": 0.004
+    },
+    {
+      "start": 47.59,
+      "end": 47.79,
+      "text": "good",
+      "confidence": 0.943
+    },
+    {
+      "start": 47.79,
+      "end": 48.11,
+      "text": "down",
+      "confidence": 0.701
+    },
+    {
+      "start": 48.11,
+      "end": 48.27,
+      "text": "a",
+      "confidence": 0.638
+    },
+    {
+      "start": 48.27,
+      "end": 48.51,
+      "text": "half.",
+      "confidence": 0.983
+    },
+    {
+      "start": 49.63,
+      "end": 49.91,
+      "text": "Big",
+      "confidence": 0.351
+    },
+    {
+      "start": 49.91,
+      "end": 50.27,
+      "text": "forward.",
+      "confidence": 0.925
+    },
+    {
+      "start": 53.08,
+      "end": 53.56,
+      "text": "60",
+      "confidence": 0.946
+    },
+    {
+      "start": 53.56,
+      "end": 53.94,
+      "text": "seconds.",
+      "confidence": 0.938
+    },
+    {
+      "start": 54.94,
+      "end": 55.24,
+      "text": "Ice",
+      "confidence": 0.072
+    },
+    {
+      "start": 55.24,
+      "end": 55.5,
+      "text": "on,",
+      "confidence": 0.93
+    },
+    {
+      "start": 59.42,
+      "end": 59.48,
+      "text": "down",
+      "confidence": 0.986
+    },
+    {
+      "start": 59.48,
+      "end": 59.7,
+      "text": "two",
+      "confidence": 0.389
+    },
+    {
+      "start": 59.7,
+      "end": 59.82,
+      "text": "and",
+      "confidence": 0.983
+    },
+    {
+      "start": 59.82,
+      "end": 59.9,
+      "text": "a",
+      "confidence": 0.971
+    },
+    {
+      "start": 59.9,
+      "end": 60.1,
+      "text": "half.",
+      "confidence": 0.998
+    },
+    {
+      "start": 63.24,
+      "end": 63.5,
+      "text": "Forward.",
+      "confidence": 0.96
+    },
+    {
+      "start": 64.47,
+      "end": 64.65,
+      "text": "Forward.",
+      "confidence": 0.776
+    },
+    {
+      "start": 67.14,
+      "end": 67.18,
+      "text": "Up.",
+      "confidence": 0.506
+    },
+    {
+      "start": 68.66,
+      "end": 68.88,
+      "text": "Put",
+      "confidence": 0.059
+    },
+    {
+      "start": 68.88,
+      "end": 68.98,
+      "text": "your",
+      "confidence": 0.446
+    },
+    {
+      "start": 68.98,
+      "end": 69.12,
+      "text": "feet",
+      "confidence": 0.947
+    },
+    {
+      "start": 69.12,
+      "end": 69.42,
+      "text": "down",
+      "confidence": 0.997
+    },
+    {
+      "start": 69.42,
+      "end": 69.6,
+      "text": "two",
+      "confidence": 0.41
+    },
+    {
+      "start": 69.6,
+      "end": 69.74,
+      "text": "and",
+      "confidence": 0.998
+    },
+    {
+      "start": 69.74,
+      "end": 69.84,
+      "text": "a",
+      "confidence": 0.984
+    },
+    {
+      "start": 69.84,
+      "end": 70.04,
+      "text": "half.",
+      "confidence": 0.999
+    },
+    {
+      "start": 70.5,
+      "end": 70.78,
+      "text": "Picking",
+      "confidence": 0.561
+    },
+    {
+      "start": 70.78,
+      "end": 70.92,
+      "text": "up",
+      "confidence": 0.989
+    },
+    {
+      "start": 70.92,
+      "end": 71.1,
+      "text": "some",
+      "confidence": 0.878
+    },
+    {
+      "start": 71.1,
+      "end": 71.3,
+      "text": "dust.",
+      "confidence": 0.658
+    },
+    {
+      "start": 72.76,
+      "end": 73.0,
+      "text": "City",
+      "confidence": 0.318
+    },
+    {
+      "start": 73.0,
+      "end": 73.22,
+      "text": "feet",
+      "confidence": 0.785
+    },
+    {
+      "start": 73.22,
+      "end": 73.58,
+      "text": "two",
+      "confidence": 0.746
+    },
+    {
+      "start": 73.58,
+      "end": 73.68,
+      "text": "and",
+      "confidence": 0.997
+    },
+    {
+      "start": 73.68,
+      "end": 73.78,
+      "text": "a",
+      "confidence": 0.992
+    },
+    {
+      "start": 73.78,
+      "end": 73.92,
+      "text": "half",
+      "confidence": 0.999
+    },
+    {
+      "start": 73.92,
+      "end": 74.16,
+      "text": "down.",
+      "confidence": 0.899
+    },
+    {
+      "start": 75.02,
+      "end": 75.04,
+      "text": "Take",
+      "confidence": 0.114
+    },
+    {
+      "start": 75.04,
+      "end": 75.36,
+      "text": "that",
+      "confidence": 0.926
+    },
+    {
+      "start": 75.36,
+      "end": 75.5,
+      "text": "out.",
+      "confidence": 0.389
+    },
+    {
+      "start": 77.39,
+      "end": 77.43,
+      "text": "Forward.",
+      "confidence": 0.996
+    },
+    {
+      "start": 79.18,
+      "end": 79.44,
+      "text": "just",
+      "confidence": 0.331
+    },
+    {
+      "start": 79.44,
+      "end": 79.62,
+      "text": "into",
+      "confidence": 0.652
+    },
+    {
+      "start": 79.62,
+      "end": 79.8,
+      "text": "the",
+      "confidence": 0.997
+    },
+    {
+      "start": 79.8,
+      "end": 79.98,
+      "text": "right",
+      "confidence": 0.995
+    },
+    {
+      "start": 79.98,
+      "end": 80.2,
+      "text": "level.",
+      "confidence": 0.813
+    },
+    {
+      "start": 81.24,
+      "end": 81.72,
+      "text": "30",
+      "confidence": 0.099
+    },
+    {
+      "start": 81.88,
+      "end": 82.36,
+      "text": "seconds.",
+      "confidence": 0.841
+    },
+    {
+      "start": 83.78,
+      "end": 83.98,
+      "text": "just.",
+      "confidence": 0.704
+    },
+    {
+      "start": 95.18,
+      "end": 95.7,
+      "text": "Okay",
+      "confidence": 0.043
+    },
+    {
+      "start": 95.7,
+      "end": 96.22,
+      "text": "engine",
+      "confidence": 0.651
+    },
+    {
+      "start": 96.22,
+      "end": 96.58,
+      "text": "stop,",
+      "confidence": 0.73
+    },
+    {
+      "start": 97.1,
+      "end": 97.62,
+      "text": "APA",
+      "confidence": 0.589
+    },
+    {
+      "start": 97.62,
+      "end": 97.78,
+      "text": "at",
+      "confidence": 0.904
+    },
+    {
+      "start": 97.78,
+      "end": 97.88,
+      "text": "a",
+      "confidence": 0.968
+    },
+    {
+      "start": 97.88,
+      "end": 98.06,
+      "text": "decent,",
+      "confidence": 0.472
+    },
+    {
+      "start": 99.5,
+      "end": 99.78,
+      "text": "I'll",
+      "confidence": 0.163
+    },
+    {
+      "start": 99.78,
+      "end": 99.96,
+      "text": "control",
+      "confidence": 0.807
+    },
+    {
+      "start": 99.96,
+      "end": 100.26,
+      "text": "both",
+      "confidence": 0.966
+    },
+    {
+      "start": 100.26,
+      "end": 100.62,
+      "text": "auto,",
+      "confidence": 0.618
+    },
+    {
+      "start": 100.76,
+      "end": 100.84,
+      "text": "decent",
+      "confidence": 0.944
+    },
+    {
+      "start": 100.84,
+      "end": 101.2,
+      "text": "engine",
+      "confidence": 0.967
+    },
+    {
+      "start": 101.2,
+      "end": 101.46,
+      "text": "command",
+      "confidence": 0.894
+    },
+    {
+      "start": 101.46,
+      "end": 101.72,
+      "text": "over",
+      "confidence": 0.391
+    },
+    {
+      "start": 101.72,
+      "end": 101.92,
+      "text": "right",
+      "confidence": 0.576
+    },
+    {
+      "start": 101.92,
+      "end": 102.16,
+      "text": "off,",
+      "confidence": 0.986
+    },
+    {
+      "start": 103.23,
+      "end": 103.29,
+      "text": "and",
+      "confidence": 0.435
+    },
+    {
+      "start": 103.29,
+      "end": 103.43,
+      "text": "then",
+      "confidence": 0.821
+    },
+    {
+      "start": 103.43,
+      "end": 103.67,
+      "text": "I'm",
+      "confidence": 0.913
+    },
+    {
+      "start": 103.67,
+      "end": 103.81,
+      "text": "off,",
+      "confidence": 0.992
+    },
+    {
+      "start": 105.2,
+      "end": 105.22,
+      "text": "what",
+      "confidence": 0.607
+    },
+    {
+      "start": 105.22,
+      "end": 105.56,
+      "text": "13",
+      "confidence": 0.711
+    },
+    {
+      "start": 105.56,
+      "end": 105.88,
+      "text": "is",
+      "confidence": 0.509
+    },
+    {
+      "start": 105.88,
+      "end": 106.04,
+      "text": "in,",
+      "confidence": 0.992
+    },
+    {
+      "start": 109.62,
+      "end": 109.98,
+      "text": "we",
+      "confidence": 0.739
+    },
+    {
+      "start": 109.98,
+      "end": 110.22,
+      "text": "copy",
+      "confidence": 0.965
+    },
+    {
+      "start": 110.22,
+      "end": 110.52,
+      "text": "it",
+      "confidence": 0.699
+    },
+    {
+      "start": 110.52,
+      "end": 110.76,
+      "text": "down",
+      "confidence": 0.996
+    },
+    {
+      "start": 110.76,
+      "end": 110.96,
+      "text": "Eagle,",
+      "confidence": 0.721
+    },
+    {
+      "start": 111.89,
+      "end": 112.47,
+      "text": "piston",
+      "confidence": 0.045
+    },
+    {
+      "start": 112.47,
+      "end": 112.97,
+      "text": "and",
+      "confidence": 0.524
+    },
+    {
+      "start": 114.86,
+      "end": 116.32,
+      "text": "quality",
+      "confidence": 0.922
+    },
+    {
+      "start": 116.32,
+      "end": 116.64,
+      "text": "base",
+      "confidence": 0.839
+    },
+    {
+      "start": 116.64,
+      "end": 117.02,
+      "text": "here,",
+      "confidence": 0.886
+    },
+    {
+      "start": 117.36,
+      "end": 117.46,
+      "text": "the",
+      "confidence": 0.559
+    },
+    {
+      "start": 117.46,
+      "end": 117.78,
+      "text": "Eagle",
+      "confidence": 0.965
+    },
+    {
+      "start": 117.78,
+      "end": 117.96,
+      "text": "has",
+      "confidence": 0.797
+    },
+    {
+      "start": 117.96,
+      "end": 118.22,
+      "text": "landed,",
+      "confidence": 0.996
+    },
+    {
+      "start": 118.8,
+      "end": 119.28,
+      "text": "rocket",
+      "confidence": 0.638
+    },
+    {
+      "start": 119.28,
+      "end": 119.62,
+      "text": "wing,",
+      "confidence": 0.633
+    },
+    {
+      "start": 120.02,
+      "end": 120.06,
+      "text": "crank",
+      "confidence": 0.567
+    },
+    {
+      "start": 120.06,
+      "end": 120.36,
+      "text": "well",
+      "confidence": 0.338
+    },
+    {
+      "start": 120.36,
+      "end": 120.54,
+      "text": "at",
+      "confidence": 0.511
+    },
+    {
+      "start": 120.54,
+      "end": 120.64,
+      "text": "the,",
+      "confidence": 0.88
+    },
+    {
+      "start": 120.78,
+      "end": 120.86,
+      "text": "we",
+      "confidence": 0.978
+    },
+    {
+      "start": 120.86,
+      "end": 121.12,
+      "text": "copy",
+      "confidence": 0.991
+    },
+    {
+      "start": 121.12,
+      "end": 121.44,
+      "text": "on",
+      "confidence": 0.708
+    },
+    {
+      "start": 121.44,
+      "end": 121.58,
+      "text": "the",
+      "confidence": 0.969
+    },
+    {
+      "start": 121.58,
+      "end": 121.86,
+      "text": "ground,",
+      "confidence": 0.998
+    },
+    {
+      "start": 122.2,
+      "end": 122.3,
+      "text": "you",
+      "confidence": 0.951
+    },
+    {
+      "start": 122.3,
+      "end": 122.44,
+      "text": "got",
+      "confidence": 0.911
+    },
+    {
+      "start": 122.44,
+      "end": 122.54,
+      "text": "a",
+      "confidence": 0.997
+    },
+    {
+      "start": 122.54,
+      "end": 122.72,
+      "text": "bunch",
+      "confidence": 0.997
+    },
+    {
+      "start": 122.72,
+      "end": 122.88,
+      "text": "of",
+      "confidence": 0.991
+    },
+    {
+      "start": 122.88,
+      "end": 123.04,
+      "text": "guys",
+      "confidence": 0.983
+    },
+    {
+      "start": 123.04,
+      "end": 123.36,
+      "text": "about",
+      "confidence": 0.95
+    },
+    {
+      "start": 123.36,
+      "end": 123.56,
+      "text": "to",
+      "confidence": 0.892
+    },
+    {
+      "start": 123.56,
+      "end": 123.74,
+      "text": "turn",
+      "confidence": 0.997
+    },
+    {
+      "start": 123.74,
+      "end": 123.98,
+      "text": "blue,",
+      "confidence": 0.985
+    },
+    {
+      "start": 124.26,
+      "end": 124.32,
+      "text": "we're",
+      "confidence": 0.977
+    },
+    {
+      "start": 124.32,
+      "end": 124.54,
+      "text": "breathing",
+      "confidence": 0.911
+    },
+    {
+      "start": 124.54,
+      "end": 124.88,
+      "text": "again,",
+      "confidence": 0.993
+    },
+    {
+      "start": 125.16,
+      "end": 125.24,
+      "text": "thanks",
+      "confidence": 0.98
+    },
+    {
+      "start": 125.24,
+      "end": 125.42,
+      "text": "a",
+      "confidence": 0.997
+    },
+    {
+      "start": 125.42,
+      "end": 125.6,
+      "text": "lot.",
+      "confidence": 1.0
+    },
+    {
+      "start": 129.37,
+      "end": 129.73,
+      "text": "Thank",
+      "confidence": 0.191
+    },
+    {
+      "start": 129.73,
+      "end": 129.91,
+      "text": "you.",
+      "confidence": 0.973
+    },
+    {
+      "start": 131.27,
+      "end": 131.63,
+      "text": "You're",
+      "confidence": 0.903
+    },
+    {
+      "start": 131.63,
+      "end": 131.79,
+      "text": "looking",
+      "confidence": 0.963
+    },
+    {
+      "start": 131.79,
+      "end": 132.11,
+      "text": "good",
+      "confidence": 0.996
+    },
+    {
+      "start": 132.11,
+      "end": 132.35,
+      "text": "here.",
+      "confidence": 0.676
+    },
+    {
+      "start": 136.05,
+      "end": 136.39,
+      "text": "Okay,",
+      "confidence": 0.324
+    },
+    {
+      "start": 136.41,
+      "end": 136.57,
+      "text": "welcome",
+      "confidence": 0.477
+    },
+    {
+      "start": 136.57,
+      "end": 136.71,
+      "text": "to",
+      "confidence": 0.799
+    },
+    {
+      "start": 136.71,
+      "end": 136.75,
+      "text": "the",
+      "confidence": 0.303
+    },
+    {
+      "start": 136.75,
+      "end": 137.01,
+      "text": "repeat",
+      "confidence": 0.129
+    },
+    {
+      "start": 137.01,
+      "end": 137.19,
+      "text": "for",
+      "confidence": 0.937
+    },
+    {
+      "start": 137.19,
+      "end": 137.27,
+      "text": "a",
+      "confidence": 0.998
+    },
+    {
+      "start": 137.27,
+      "end": 137.41,
+      "text": "minute.",
+      "confidence": 0.995
+    },
+    {
+      "start": 139.1,
+      "end": 139.46,
+      "text": "After",
+      "confidence": 0.657
+    },
+    {
+      "start": 139.46,
+      "end": 139.66,
+      "text": "all,",
+      "confidence": 0.908
+    },
+    {
+      "start": 139.72,
+      "end": 139.8,
+      "text": "Mom,",
+      "confidence": 0.17
+    },
+    {
+      "start": 140.16,
+      "end": 140.22,
+      "text": "take",
+      "confidence": 0.739
+    },
+    {
+      "start": 140.22,
+      "end": 140.36,
+      "text": "care",
+      "confidence": 0.919
+    },
+    {
+      "start": 140.36,
+      "end": 140.46,
+      "text": "of",
+      "confidence": 0.977
+    },
+    {
+      "start": 140.46,
+      "end": 140.54,
+      "text": "the",
+      "confidence": 0.925
+    },
+    {
+      "start": 140.54,
+      "end": 140.66,
+      "text": "people.",
+      "confidence": 0.64
+    },
+    {
+      "start": 142.32,
+      "end": 142.68,
+      "text": "I'll",
+      "confidence": 0.308
+    },
+    {
+      "start": 142.68,
+      "end": 142.82,
+      "text": "get",
+      "confidence": 0.71
+    },
+    {
+      "start": 142.82,
+      "end": 142.96,
+      "text": "this",
+      "confidence": 0.479
+    },
+    {
+      "start": 142.96,
+      "end": 143.12,
+      "text": "off",
+      "confidence": 0.096
+    },
+    {
+      "start": 143.12,
+      "end": 143.3,
+      "text": "the",
+      "confidence": 0.811
+    },
+    {
+      "start": 143.3,
+      "end": 143.44,
+      "text": "bed.",
+      "confidence": 0.152
+    },
+    {
+      "start": 151.6,
+      "end": 151.76,
+      "text": "Very",
+      "confidence": 0.276
+    },
+    {
+      "start": 151.76,
+      "end": 152.1,
+      "text": "smooth",
+      "confidence": 0.188
+    },
+    {
+      "start": 152.1,
+      "end": 152.36,
+      "text": "touchdown.",
+      "confidence": 0.983
+    }
+  ],
+  "sentences": [
+    {
+      "start": 0.0,
+      "end": 0.52,
+      "text": "15 forward,"
+    },
+    {
+      "start": 3.29,
+      "end": 4.73,
+      "text": "altitude, velocity, light,"
+    },
+    {
+      "start": 5.76,
+      "end": 7.8,
+      "text": "and half down, to 20 feet,"
+    },
+    {
+      "start": 9.66,
+      "end": 10.58,
+      "text": "15 forward,"
+    },
+    {
+      "start": 13.24,
+      "end": 17.66,
+      "text": "forward, coming down nicely, 200 feet, four and a half down, five and a half down,"
+    },
+    {
+      "start": 21.6,
+      "end": 26.51,
+      "text": "within 50, and half down, five and a half down, nine forward,"
+    },
+    {
+      "start": 28.87,
+      "end": 29.53,
+      "text": "that's good,"
+    },
+    {
+      "start": 30.64,
+      "end": 31.3,
+      "text": "and 20 feet,"
+    },
+    {
+      "start": 36.12,
+      "end": 38.22,
+      "text": "100 feet, three and a half down, nine forward,"
+    },
+    {
+      "start": 39.36,
+      "end": 40.2,
+      "text": "five percent,"
+    },
+    {
+      "start": 41.95,
+      "end": 43.77,
+      "text": "75 feet,"
+    },
+    {
+      "start": 46.27,
+      "end": 48.51,
+      "text": "feet, looking good down a half."
+    },
+    {
+      "start": 49.63,
+      "end": 50.27,
+      "text": "Big forward."
+    },
+    {
+      "start": 53.08,
+      "end": 53.94,
+      "text": "60 seconds."
+    },
+    {
+      "start": 54.94,
+      "end": 55.5,
+      "text": "Ice on,"
+    },
+    {
+      "start": 59.42,
+      "end": 60.1,
+      "text": "down two and a half."
+    },
+    {
+      "start": 63.24,
+      "end": 63.5,
+      "text": "Forward."
+    },
+    {
+      "start": 64.47,
+      "end": 64.65,
+      "text": "Forward."
+    },
+    {
+      "start": 67.14,
+      "end": 67.18,
+      "text": "Up."
+    },
+    {
+      "start": 68.66,
+      "end": 70.04,
+      "text": "Put your feet down two and a half."
+    },
+    {
+      "start": 70.5,
+      "end": 71.3,
+      "text": "Picking up some dust."
+    },
+    {
+      "start": 72.76,
+      "end": 74.16,
+      "text": "City feet two and a half down."
+    },
+    {
+      "start": 75.02,
+      "end": 75.5,
+      "text": "Take that out."
+    },
+    {
+      "start": 77.39,
+      "end": 77.43,
+      "text": "Forward."
+    },
+    {
+      "start": 79.18,
+      "end": 80.2,
+      "text": "just into the right level."
+    },
+    {
+      "start": 81.24,
+      "end": 82.36,
+      "text": "30 seconds."
+    },
+    {
+      "start": 83.78,
+      "end": 83.98,
+      "text": "just."
+    },
+    {
+      "start": 95.18,
+      "end": 98.06,
+      "text": "Okay engine stop, APA at a decent,"
+    },
+    {
+      "start": 99.5,
+      "end": 102.16,
+      "text": "I'll control both auto, decent engine command over right off,"
+    },
+    {
+      "start": 103.23,
+      "end": 103.81,
+      "text": "and then I'm off,"
+    },
+    {
+      "start": 105.2,
+      "end": 106.04,
+      "text": "what 13 is in,"
+    },
+    {
+      "start": 109.62,
+      "end": 110.96,
+      "text": "we copy it down Eagle,"
+    },
+    {
+      "start": 111.89,
+      "end": 112.97,
+      "text": "piston and"
+    },
+    {
+      "start": 114.86,
+      "end": 120.64,
+      "text": "quality base here, the Eagle has landed, rocket wing, crank well at the,"
+    },
+    {
+      "start": 120.78,
+      "end": 125.6,
+      "text": "we copy on the ground, you got a bunch of guys about to turn blue, we're breathing again, thanks a lot."
+    },
+    {
+      "start": 129.37,
+      "end": 129.91,
+      "text": "Thank you."
+    },
+    {
+      "start": 131.27,
+      "end": 132.35,
+      "text": "You're looking good here."
+    },
+    {
+      "start": 136.05,
+      "end": 137.41,
+      "text": "Okay, welcome to the repeat for a minute."
+    },
+    {
+      "start": 139.1,
+      "end": 140.66,
+      "text": "After all, Mom, take care of the people."
+    },
+    {
+      "start": 142.32,
+      "end": 143.44,
+      "text": "I'll get this off the bed."
+    },
+    {
+      "start": 151.6,
+      "end": 152.36,
+      "text": "Very smooth touchdown."
+    }
+  ],
+  "models": {
+    "transcriber": "Whisper base.en (CPU int8)",
+    "embedder": "all-MiniLM-L6-v2 (ONNX uint8)"
+  },
+  "clips": [
+    {
+      "id": "clip-1",
+      "start": 105.2,
+      "end": 137.41,
+      "title": "The Eagle has landed",
+      "text": "what 13 is in, we copy it down Eagle, piston and quality base here, the Eagle has landed, rocket wing, crank well at the, we copy on the ground, you got a bunch of guys about to turn blue, we're breathing again, thanks a lot. Thank you. You're looking good here. Okay, welcome to the repeat for a minute.",
+      "words": [
+        {
+          "start": 105.2,
+          "end": 105.22,
+          "text": "what",
+          "confidence": 0.607
+        },
+        {
+          "start": 105.22,
+          "end": 105.56,
+          "text": "13",
+          "confidence": 0.711
+        },
+        {
+          "start": 105.56,
+          "end": 105.88,
+          "text": "is",
+          "confidence": 0.509
+        },
+        {
+          "start": 105.88,
+          "end": 106.04,
+          "text": "in,",
+          "confidence": 0.992
+        },
+        {
+          "start": 109.62,
+          "end": 109.98,
+          "text": "we",
+          "confidence": 0.739
+        },
+        {
+          "start": 109.98,
+          "end": 110.22,
+          "text": "copy",
+          "confidence": 0.965
+        },
+        {
+          "start": 110.22,
+          "end": 110.52,
+          "text": "it",
+          "confidence": 0.699
+        },
+        {
+          "start": 110.52,
+          "end": 110.76,
+          "text": "down",
+          "confidence": 0.996
+        },
+        {
+          "start": 110.76,
+          "end": 110.96,
+          "text": "Eagle,",
+          "confidence": 0.721
+        },
+        {
+          "start": 111.89,
+          "end": 112.47,
+          "text": "piston",
+          "confidence": 0.045
+        },
+        {
+          "start": 112.47,
+          "end": 112.97,
+          "text": "and",
+          "confidence": 0.524
+        },
+        {
+          "start": 114.86,
+          "end": 116.32,
+          "text": "quality",
+          "confidence": 0.922
+        },
+        {
+          "start": 116.32,
+          "end": 116.64,
+          "text": "base",
+          "confidence": 0.839
+        },
+        {
+          "start": 116.64,
+          "end": 117.02,
+          "text": "here,",
+          "confidence": 0.886
+        },
+        {
+          "start": 117.36,
+          "end": 117.46,
+          "text": "the",
+          "confidence": 0.559
+        },
+        {
+          "start": 117.46,
+          "end": 117.78,
+          "text": "Eagle",
+          "confidence": 0.965
+        },
+        {
+          "start": 117.78,
+          "end": 117.96,
+          "text": "has",
+          "confidence": 0.797
+        },
+        {
+          "start": 117.96,
+          "end": 118.22,
+          "text": "landed,",
+          "confidence": 0.996
+        },
+        {
+          "start": 118.8,
+          "end": 119.28,
+          "text": "rocket",
+          "confidence": 0.638
+        },
+        {
+          "start": 119.28,
+          "end": 119.62,
+          "text": "wing,",
+          "confidence": 0.633
+        },
+        {
+          "start": 120.02,
+          "end": 120.06,
+          "text": "crank",
+          "confidence": 0.567
+        },
+        {
+          "start": 120.06,
+          "end": 120.36,
+          "text": "well",
+          "confidence": 0.338
+        },
+        {
+          "start": 120.36,
+          "end": 120.54,
+          "text": "at",
+          "confidence": 0.511
+        },
+        {
+          "start": 120.54,
+          "end": 120.64,
+          "text": "the,",
+          "confidence": 0.88
+        },
+        {
+          "start": 120.78,
+          "end": 120.86,
+          "text": "we",
+          "confidence": 0.978
+        },
+        {
+          "start": 120.86,
+          "end": 121.12,
+          "text": "copy",
+          "confidence": 0.991
+        },
+        {
+          "start": 121.12,
+          "end": 121.44,
+          "text": "on",
+          "confidence": 0.708
+        },
+        {
+          "start": 121.44,
+          "end": 121.58,
+          "text": "the",
+          "confidence": 0.969
+        },
+        {
+          "start": 121.58,
+          "end": 121.86,
+          "text": "ground,",
+          "confidence": 0.998
+        },
+        {
+          "start": 122.2,
+          "end": 122.3,
+          "text": "you",
+          "confidence": 0.951
+        },
+        {
+          "start": 122.3,
+          "end": 122.44,
+          "text": "got",
+          "confidence": 0.911
+        },
+        {
+          "start": 122.44,
+          "end": 122.54,
+          "text": "a",
+          "confidence": 0.997
+        },
+        {
+          "start": 122.54,
+          "end": 122.72,
+          "text": "bunch",
+          "confidence": 0.997
+        },
+        {
+          "start": 122.72,
+          "end": 122.88,
+          "text": "of",
+          "confidence": 0.991
+        },
+        {
+          "start": 122.88,
+          "end": 123.04,
+          "text": "guys",
+          "confidence": 0.983
+        },
+        {
+          "start": 123.04,
+          "end": 123.36,
+          "text": "about",
+          "confidence": 0.95
+        },
+        {
+          "start": 123.36,
+          "end": 123.56,
+          "text": "to",
+          "confidence": 0.892
+        },
+        {
+          "start": 123.56,
+          "end": 123.74,
+          "text": "turn",
+          "confidence": 0.997
+        },
+        {
+          "start": 123.74,
+          "end": 123.98,
+          "text": "blue,",
+          "confidence": 0.985
+        },
+        {
+          "start": 124.26,
+          "end": 124.32,
+          "text": "we're",
+          "confidence": 0.977
+        },
+        {
+          "start": 124.32,
+          "end": 124.54,
+          "text": "breathing",
+          "confidence": 0.911
+        },
+        {
+          "start": 124.54,
+          "end": 124.88,
+          "text": "again,",
+          "confidence": 0.993
+        },
+        {
+          "start": 125.16,
+          "end": 125.24,
+          "text": "thanks",
+          "confidence": 0.98
+        },
+        {
+          "start": 125.24,
+          "end": 125.42,
+          "text": "a",
+          "confidence": 0.997
+        },
+        {
+          "start": 125.42,
+          "end": 125.6,
+          "text": "lot.",
+          "confidence": 1.0
+        },
+        {
+          "start": 129.37,
+          "end": 129.73,
+          "text": "Thank",
+          "confidence": 0.191
+        },
+        {
+          "start": 129.73,
+          "end": 129.91,
+          "text": "you.",
+          "confidence": 0.973
+        },
+        {
+          "start": 131.27,
+          "end": 131.63,
+          "text": "You're",
+          "confidence": 0.903
+        },
+        {
+          "start": 131.63,
+          "end": 131.79,
+          "text": "looking",
+          "confidence": 0.963
+        },
+        {
+          "start": 131.79,
+          "end": 132.11,
+          "text": "good",
+          "confidence": 0.996
+        },
+        {
+          "start": 132.11,
+          "end": 132.35,
+          "text": "here.",
+          "confidence": 0.676
+        },
+        {
+          "start": 136.05,
+          "end": 136.39,
+          "text": "Okay,",
+          "confidence": 0.324
+        },
+        {
+          "start": 136.41,
+          "end": 136.57,
+          "text": "welcome",
+          "confidence": 0.477
+        },
+        {
+          "start": 136.57,
+          "end": 136.71,
+          "text": "to",
+          "confidence": 0.799
+        },
+        {
+          "start": 136.71,
+          "end": 136.75,
+          "text": "the",
+          "confidence": 0.303
+        },
+        {
+          "start": 136.75,
+          "end": 137.01,
+          "text": "repeat",
+          "confidence": 0.129
+        },
+        {
+          "start": 137.01,
+          "end": 137.19,
+          "text": "for",
+          "confidence": 0.937
+        },
+        {
+          "start": 137.19,
+          "end": 137.27,
+          "text": "a",
+          "confidence": 0.998
+        },
+        {
+          "start": 137.27,
+          "end": 137.41,
+          "text": "minute.",
+          "confidence": 0.995
+        }
+      ],
+      "score": 80,
+      "reasons": [
+        "Opens with a question or a direct lead",
+        "Starts and ends at speech breaks",
+        "Close to the main topic of this recording"
+      ],
+      "signals": {
+        "relevance": 86,
+        "coherence": 41,
+        "pace": 88,
+        "boundaries": 100,
+        "duration": 98,
+        "hook": 100,
+        "completeness": 73
+      }
+    },
+    {
+      "id": "clip-2",
+      "start": 59.42,
+      "end": 82.36,
+      "title": "Down two and a half",
+      "text": "down two and a half. Forward. Forward. Up. Put your feet down two and a half. Picking up some dust. City feet two and a half down. Take that out. Forward. just into the right level. 30 seconds.",
+      "words": [
+        {
+          "start": 59.42,
+          "end": 59.48,
+          "text": "down",
+          "confidence": 0.986
+        },
+        {
+          "start": 59.48,
+          "end": 59.7,
+          "text": "two",
+          "confidence": 0.389
+        },
+        {
+          "start": 59.7,
+          "end": 59.82,
+          "text": "and",
+          "confidence": 0.983
+        },
+        {
+          "start": 59.82,
+          "end": 59.9,
+          "text": "a",
+          "confidence": 0.971
+        },
+        {
+          "start": 59.9,
+          "end": 60.1,
+          "text": "half.",
+          "confidence": 0.998
+        },
+        {
+          "start": 63.24,
+          "end": 63.5,
+          "text": "Forward.",
+          "confidence": 0.96
+        },
+        {
+          "start": 64.47,
+          "end": 64.65,
+          "text": "Forward.",
+          "confidence": 0.776
+        },
+        {
+          "start": 67.14,
+          "end": 67.18,
+          "text": "Up.",
+          "confidence": 0.506
+        },
+        {
+          "start": 68.66,
+          "end": 68.88,
+          "text": "Put",
+          "confidence": 0.059
+        },
+        {
+          "start": 68.88,
+          "end": 68.98,
+          "text": "your",
+          "confidence": 0.446
+        },
+        {
+          "start": 68.98,
+          "end": 69.12,
+          "text": "feet",
+          "confidence": 0.947
+        },
+        {
+          "start": 69.12,
+          "end": 69.42,
+          "text": "down",
+          "confidence": 0.997
+        },
+        {
+          "start": 69.42,
+          "end": 69.6,
+          "text": "two",
+          "confidence": 0.41
+        },
+        {
+          "start": 69.6,
+          "end": 69.74,
+          "text": "and",
+          "confidence": 0.998
+        },
+        {
+          "start": 69.74,
+          "end": 69.84,
+          "text": "a",
+          "confidence": 0.984
+        },
+        {
+          "start": 69.84,
+          "end": 70.04,
+          "text": "half.",
+          "confidence": 0.999
+        },
+        {
+          "start": 70.5,
+          "end": 70.78,
+          "text": "Picking",
+          "confidence": 0.561
+        },
+        {
+          "start": 70.78,
+          "end": 70.92,
+          "text": "up",
+          "confidence": 0.989
+        },
+        {
+          "start": 70.92,
+          "end": 71.1,
+          "text": "some",
+          "confidence": 0.878
+        },
+        {
+          "start": 71.1,
+          "end": 71.3,
+          "text": "dust.",
+          "confidence": 0.658
+        },
+        {
+          "start": 72.76,
+          "end": 73.0,
+          "text": "City",
+          "confidence": 0.318
+        },
+        {
+          "start": 73.0,
+          "end": 73.22,
+          "text": "feet",
+          "confidence": 0.785
+        },
+        {
+          "start": 73.22,
+          "end": 73.58,
+          "text": "two",
+          "confidence": 0.746
+        },
+        {
+          "start": 73.58,
+          "end": 73.68,
+          "text": "and",
+          "confidence": 0.997
+        },
+        {
+          "start": 73.68,
+          "end": 73.78,
+          "text": "a",
+          "confidence": 0.992
+        },
+        {
+          "start": 73.78,
+          "end": 73.92,
+          "text": "half",
+          "confidence": 0.999
+        },
+        {
+          "start": 73.92,
+          "end": 74.16,
+          "text": "down.",
+          "confidence": 0.899
+        },
+        {
+          "start": 75.02,
+          "end": 75.04,
+          "text": "Take",
+          "confidence": 0.114
+        },
+        {
+          "start": 75.04,
+          "end": 75.36,
+          "text": "that",
+          "confidence": 0.926
+        },
+        {
+          "start": 75.36,
+          "end": 75.5,
+          "text": "out.",
+          "confidence": 0.389
+        },
+        {
+          "start": 77.39,
+          "end": 77.43,
+          "text": "Forward.",
+          "confidence": 0.996
+        },
+        {
+          "start": 79.18,
+          "end": 79.44,
+          "text": "just",
+          "confidence": 0.331
+        },
+        {
+          "start": 79.44,
+          "end": 79.62,
+          "text": "into",
+          "confidence": 0.652
+        },
+        {
+          "start": 79.62,
+          "end": 79.8,
+          "text": "the",
+          "confidence": 0.997
+        },
+        {
+          "start": 79.8,
+          "end": 79.98,
+          "text": "right",
+          "confidence": 0.995
+        },
+        {
+          "start": 79.98,
+          "end": 80.2,
+          "text": "level.",
+          "confidence": 0.813
+        },
+        {
+          "start": 81.24,
+          "end": 81.72,
+          "text": "30",
+          "confidence": 0.099
+        },
+        {
+          "start": 81.88,
+          "end": 82.36,
+          "text": "seconds.",
+          "confidence": 0.841
+        }
+      ],
+      "score": 79,
+      "reasons": [
+        "Starts and ends at speech breaks",
+        "Close to the main topic of this recording",
+        "Mostly complete, varied sentences"
+      ],
+      "signals": {
+        "relevance": 100,
+        "coherence": 55,
+        "pace": 81,
+        "boundaries": 100,
+        "duration": 83,
+        "hook": 65,
+        "completeness": 92
+      }
+    },
+    {
+      "id": "clip-3",
+      "start": 3.29,
+      "end": 29.53,
+      "title": "Four and a half down",
+      "text": "altitude, velocity, light, and half down, to 20 feet, 15 forward, forward, coming down nicely, 200 feet, four and a half down, five and a half down, within 50, and half down, five and a half down, nine forward, that's good,",
+      "words": [
+        {
+          "start": 3.29,
+          "end": 3.81,
+          "text": "altitude,",
+          "confidence": 0.902
+        },
+        {
+          "start": 4.13,
+          "end": 4.45,
+          "text": "velocity,",
+          "confidence": 0.996
+        },
+        {
+          "start": 4.69,
+          "end": 4.73,
+          "text": "light,",
+          "confidence": 0.517
+        },
+        {
+          "start": 5.76,
+          "end": 6.28,
+          "text": "and",
+          "confidence": 0.797
+        },
+        {
+          "start": 6.28,
+          "end": 6.5,
+          "text": "half",
+          "confidence": 0.432
+        },
+        {
+          "start": 6.5,
+          "end": 6.8,
+          "text": "down,",
+          "confidence": 0.896
+        },
+        {
+          "start": 7.24,
+          "end": 7.32,
+          "text": "to",
+          "confidence": 0.054
+        },
+        {
+          "start": 7.32,
+          "end": 7.56,
+          "text": "20",
+          "confidence": 0.89
+        },
+        {
+          "start": 7.56,
+          "end": 7.8,
+          "text": "feet,",
+          "confidence": 0.967
+        },
+        {
+          "start": 9.66,
+          "end": 10.04,
+          "text": "15",
+          "confidence": 0.945
+        },
+        {
+          "start": 10.04,
+          "end": 10.58,
+          "text": "forward,",
+          "confidence": 0.93
+        },
+        {
+          "start": 13.24,
+          "end": 13.72,
+          "text": "forward,",
+          "confidence": 0.798
+        },
+        {
+          "start": 13.86,
+          "end": 13.94,
+          "text": "coming",
+          "confidence": 0.692
+        },
+        {
+          "start": 13.94,
+          "end": 14.2,
+          "text": "down",
+          "confidence": 0.99
+        },
+        {
+          "start": 14.2,
+          "end": 14.38,
+          "text": "nicely,",
+          "confidence": 0.441
+        },
+        {
+          "start": 14.76,
+          "end": 14.92,
+          "text": "200",
+          "confidence": 0.65
+        },
+        {
+          "start": 14.92,
+          "end": 15.18,
+          "text": "feet,",
+          "confidence": 0.986
+        },
+        {
+          "start": 15.62,
+          "end": 15.82,
+          "text": "four",
+          "confidence": 0.354
+        },
+        {
+          "start": 15.82,
+          "end": 15.94,
+          "text": "and",
+          "confidence": 0.978
+        },
+        {
+          "start": 15.94,
+          "end": 15.98,
+          "text": "a",
+          "confidence": 0.967
+        },
+        {
+          "start": 15.98,
+          "end": 16.16,
+          "text": "half",
+          "confidence": 0.999
+        },
+        {
+          "start": 16.16,
+          "end": 16.4,
+          "text": "down,",
+          "confidence": 0.995
+        },
+        {
+          "start": 16.72,
+          "end": 17.02,
+          "text": "five",
+          "confidence": 0.976
+        },
+        {
+          "start": 17.02,
+          "end": 17.16,
+          "text": "and",
+          "confidence": 0.996
+        },
+        {
+          "start": 17.16,
+          "end": 17.24,
+          "text": "a",
+          "confidence": 0.986
+        },
+        {
+          "start": 17.24,
+          "end": 17.4,
+          "text": "half",
+          "confidence": 1.0
+        },
+        {
+          "start": 17.4,
+          "end": 17.66,
+          "text": "down,",
+          "confidence": 0.993
+        },
+        {
+          "start": 21.6,
+          "end": 21.72,
+          "text": "within",
+          "confidence": 0.738
+        },
+        {
+          "start": 21.72,
+          "end": 21.98,
+          "text": "50,",
+          "confidence": 0.202
+        },
+        {
+          "start": 22.44,
+          "end": 22.66,
+          "text": "and",
+          "confidence": 0.904
+        },
+        {
+          "start": 22.66,
+          "end": 23.12,
+          "text": "half",
+          "confidence": 1.0
+        },
+        {
+          "start": 23.12,
+          "end": 23.34,
+          "text": "down,",
+          "confidence": 0.985
+        },
+        {
+          "start": 23.64,
+          "end": 23.88,
+          "text": "five",
+          "confidence": 0.979
+        },
+        {
+          "start": 23.88,
+          "end": 24.04,
+          "text": "and",
+          "confidence": 0.998
+        },
+        {
+          "start": 24.04,
+          "end": 24.1,
+          "text": "a",
+          "confidence": 0.985
+        },
+        {
+          "start": 24.1,
+          "end": 24.26,
+          "text": "half",
+          "confidence": 1.0
+        },
+        {
+          "start": 24.26,
+          "end": 24.5,
+          "text": "down,",
+          "confidence": 0.991
+        },
+        {
+          "start": 24.88,
+          "end": 25.22,
+          "text": "nine",
+          "confidence": 0.828
+        },
+        {
+          "start": 26.05,
+          "end": 26.51,
+          "text": "forward,",
+          "confidence": 0.963
+        },
+        {
+          "start": 28.87,
+          "end": 29.35,
+          "text": "that's",
+          "confidence": 0.621
+        },
+        {
+          "start": 29.35,
+          "end": 29.53,
+          "text": "good,",
+          "confidence": 0.998
+        }
+      ],
+      "score": 71,
+      "reasons": [
+        "Starts and ends at speech breaks",
+        "Close to the main topic of this recording",
+        "About 94 spoken words per minute"
+      ],
+      "signals": {
+        "relevance": 95,
+        "coherence": 65,
+        "pace": 77,
+        "boundaries": 100,
+        "duration": 95,
+        "hook": 65,
+        "completeness": 32
+      }
+    },
+    {
+      "id": "clip-4",
+      "start": 36.12,
+      "end": 55.5,
+      "title": "Looking good down a half",
+      "text": "100 feet, three and a half down, nine forward, five percent, 75 feet, feet, looking good down a half. Big forward. 60 seconds. Ice on,",
+      "words": [
+        {
+          "start": 36.12,
+          "end": 36.16,
+          "text": "100",
+          "confidence": 0.62
+        },
+        {
+          "start": 36.16,
+          "end": 36.48,
+          "text": "feet,",
+          "confidence": 0.999
+        },
+        {
+          "start": 36.82,
+          "end": 36.94,
+          "text": "three",
+          "confidence": 0.947
+        },
+        {
+          "start": 36.94,
+          "end": 37.04,
+          "text": "and",
+          "confidence": 0.997
+        },
+        {
+          "start": 37.04,
+          "end": 37.12,
+          "text": "a",
+          "confidence": 0.981
+        },
+        {
+          "start": 37.12,
+          "end": 37.28,
+          "text": "half",
+          "confidence": 1.0
+        },
+        {
+          "start": 37.28,
+          "end": 37.52,
+          "text": "down,",
+          "confidence": 0.992
+        },
+        {
+          "start": 37.82,
+          "end": 37.86,
+          "text": "nine",
+          "confidence": 0.993
+        },
+        {
+          "start": 37.86,
+          "end": 38.22,
+          "text": "forward,",
+          "confidence": 0.985
+        },
+        {
+          "start": 39.36,
+          "end": 39.92,
+          "text": "five",
+          "confidence": 0.645
+        },
+        {
+          "start": 39.92,
+          "end": 40.2,
+          "text": "percent,",
+          "confidence": 0.872
+        },
+        {
+          "start": 41.95,
+          "end": 41.99,
+          "text": "75",
+          "confidence": 0.238
+        },
+        {
+          "start": 41.99,
+          "end": 43.77,
+          "text": "feet,",
+          "confidence": 0.937
+        },
+        {
+          "start": 46.27,
+          "end": 47.23,
+          "text": "feet,",
+          "confidence": 0.997
+        },
+        {
+          "start": 47.23,
+          "end": 47.59,
+          "text": "looking",
+          "confidence": 0.004
+        },
+        {
+          "start": 47.59,
+          "end": 47.79,
+          "text": "good",
+          "confidence": 0.943
+        },
+        {
+          "start": 47.79,
+          "end": 48.11,
+          "text": "down",
+          "confidence": 0.701
+        },
+        {
+          "start": 48.11,
+          "end": 48.27,
+          "text": "a",
+          "confidence": 0.638
+        },
+        {
+          "start": 48.27,
+          "end": 48.51,
+          "text": "half.",
+          "confidence": 0.983
+        },
+        {
+          "start": 49.63,
+          "end": 49.91,
+          "text": "Big",
+          "confidence": 0.351
+        },
+        {
+          "start": 49.91,
+          "end": 50.27,
+          "text": "forward.",
+          "confidence": 0.925
+        },
+        {
+          "start": 53.08,
+          "end": 53.56,
+          "text": "60",
+          "confidence": 0.946
+        },
+        {
+          "start": 53.56,
+          "end": 53.94,
+          "text": "seconds.",
+          "confidence": 0.938
+        },
+        {
+          "start": 54.94,
+          "end": 55.24,
+          "text": "Ice",
+          "confidence": 0.072
+        },
+        {
+          "start": 55.24,
+          "end": 55.5,
+          "text": "on,",
+          "confidence": 0.93
+        }
+      ],
+      "score": 72,
+      "reasons": [
+        "Starts and ends at speech breaks",
+        "Close to the main topic of this recording",
+        "About 77 spoken words per minute"
+      ],
+      "signals": {
+        "relevance": 100,
+        "coherence": 47,
+        "pace": 64,
+        "boundaries": 100,
+        "duration": 65,
+        "hook": 78,
+        "completeness": 69
+      }
+    }
+  ]
+}

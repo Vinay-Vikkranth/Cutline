@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cutline · Local video studio</title>
+    <link rel="icon" href="/web/logo.svg" />
+    <link rel="stylesheet" href="/web/style.css" />
+  </head>
+  <body>
+    <header class="between">
+      <div class="row">
+        <div class="brand row">
+          <img src="/web/logo.svg" width="33" alt="" />Cutline
+        </div>
+        <div class="crumb">/</div>
+        <button id="library" title="Open project library">
+          <span id="project">Projects</span><span data-i="chev"></span>
+        </button>
+      </div>
+      <div class="row">
+        <button id="help" class="ghost" data-i="info">Studio guide</button
+        ><button class="btn" id="upload" data-i="up">Import video</button
+        ><button class="btn accent" data-i="down" id="export" disabled>
+          Export clip
+        </button>
+      </div>
+    </header>
+    <div id="load">Opening your local workspace…</div>
+    <main hidden id="studio">
+      <aside class="leftbar">
+        <div class="between">
+          <h2 class="row"><span data-i="star"></span>Highlights</h2>
+          <span class="pill mono" id="count"></span>
+        </div>
+        <form class="search row" id="form">
+          <span data-i="search"></span
+          ><input
+            type="search"
+            placeholder="Search by meaning"
+            maxlength="500"
+            required
+            id="query"
+            aria-label="Search the video by meaning"
+          /><button type="submit" data-i="arrow" aria-label="Search"></button>
+        </form>
+        <div class="between">
+          <span class="eyebrow" id="label">Suggested clips</span
+          ><button id="clearSearch" hidden>Clear</button>
+        </div>
+        <div id="cards"></div>
+        <div class="model row">
+          <div class="led"></div>
+          <span>On device · Whisper + MiniLM</span>
+        </div>
+      </aside>
+      <section class="preview">
+        <div class="between previewTop">
+          <span class="eyebrow">Preview</span>
+          <div class="row">
+            <label class="row muted"
+              ><select id="aspect" aria-label="Aspect ratio">
+                <option value="original">Original</option>
+                <option value="9:16">9:16 · Vertical</option>
+                <option value="1:1">1:1 · Square</option>
+                <option value="16:9">16:9 · Wide</option>
+              </select></label
+            ><button
+              class="iconbtn"
+              id="full"
+              data-i="expand"
+              aria-label="Expand player"
+            ></button>
+          </div>
+        </div>
+        <div class="stage" id="stage">
+          <div id="frame">
+            <video playsinline preload="auto" id="video"></video>
+            <div id="captions"></div>
+          </div>
+        </div>
+        <div class="seek">
+          <input
+            id="playhead"
+            aria-label="Seek in clip"
+            type="range"
+            step="0.01"
+            min="0"
+            max="1"
+          />
+        </div>
+        <div class="between controls">
+          <div class="row mono clock">
+            <span id="time"></span><span class="muted" id="total"></span>
+          </div>
+          <div class="row transport">
+            <button
+              aria-label="Seek back five seconds"
+              id="prev"
+              data-i="prev"
+            ></button
+            ><button id="play" aria-label="Play" data-i="play"></button
+            ><button
+              aria-label="Seek forward five seconds"
+              id="next"
+              data-i="next"
+            ></button>
+          </div>
+          <div class="row">
+            <select id="speed" aria-label="Playback speed">
+              <option value="0.75">0.75×</option>
+              <option selected value="1">1×</option>
+              <option value="1.5">1.5×</option>
+              <option value="2">2×</option></select
+            ><button
+              id="sound"
+              data-i="sound"
+              aria-label="Toggle audio"
+            ></button>
+          </div>
+        </div>
+        <div class="between clipName">
+          <h1 id="clipTitle"></h1>
+          <button id="why" class="row" data-i="info">Why this clip?</button>
+        </div>
+        <div class="small" id="reason"></div>
+      </section>
+      <aside class="editor">
+        <div class="between">
+          <h2>Captions</h2>
+          <button class="link" id="revert" disabled>Reset edits</button>
+        </div>
+        <div class="styles row">
+          <button data-style="signal" class="active"><b>Aa</b>Signal</button
+          ><button data-style="paper"><b>Aa</b>Paper</button
+          ><button data-style="none"><b>∅</b>Off</button>
+        </div>
+        <div class="between">
+          <div class="eyebrow">Transcript</div>
+          <button id="edit" class="link" data-i="edit">Edit words</button>
+        </div>
+        <div id="words"></div>
+        <p class="small" id="hint">Machine draft · Select a word to seek.</p>
+      </aside>
+      <section class="timeline">
+        <div class="between wrap">
+          <div class="row">
+            <h2>Timeline</h2>
+            <span class="pill mono" id="length"></span>
+          </div>
+          <div class="row trim wrap">
+            <label
+              >In
+              <input
+                type="number"
+                id="start"
+                min="0"
+                step="0.01"
+                aria-label="Start seconds"
+            /></label>
+            <label
+              >Out
+              <input
+                type="number"
+                id="end"
+                min="0"
+                step="0.01"
+                aria-label="End seconds" /></label
+            ><span class="small">sec</span
+            ><button id="reset" class="link" data-i="back">Reset trim</button>
+          </div>
+        </div>
+        <div class="ruler mono" id="ticks"></div>
+        <div class="wave" id="wave">
+          <canvas id="peaks"></canvas>
+          <div id="selection">
+            <button id="a" aria-label="Drag clip start"></button
+            ><button id="b" aria-label="Drag clip end"></button>
+          </div>
+          <div id="needle"></div>
+        </div>
+        <div class="between small wrap">
+          <span>Drag the edges to trim · Space to play</span
+          ><button id="credits" class="link">Source &amp; model notes</button>
+        </div>
+      </section>
+    </main>
+    <dialog id="dialog">
+      <div class="between">
+        <h2 id="dt"></h2>
+        <button
+          id="x"
+          data-close
+          data-i="close"
+          aria-label="Close dialog"
+        ></button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+    <div id="toast" hidden role="status"></div>
+    <script src="/web/main.js"></script>
+  </body>
+</html>

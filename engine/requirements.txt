@@ -1,0 +1,9 @@
+# Verified on Python 3.12 (Windows x64). One-time setup in a project venv.
+numpy==2.2.5
+setuptools==80.9.0
+faster-whisper==1.2.1
+ctranslate2==4.6.0
+av==15.1.0
+onnxruntime==1.23.2
+tokenizers==0.21.1
+huggingface-hub==0.34.3

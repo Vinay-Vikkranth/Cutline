@@ -1,0 +1,42 @@
+# Private recordings, local transcripts and generated files
+.data/
+.cutline-*/
+exports/
+uploads/
+*.mp4
+!media/demo.mp4
+*.srt
+*.ass
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.ogg
+media/.archive/
+
+# Local model artifacts, dependencies, environments and secrets
+.models/
+.deps/
+.venv/
+venv/
+.env
+.env.*
+*.part
+*.log
+*.pid
+
+# Test, build and editor output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.ruff_cache/
+.mypy_cache/
+.vscode/
+.idea/
+node_modules/
+test-results/
+playwright-report/
+Thumbs.db
+.DS_Store
